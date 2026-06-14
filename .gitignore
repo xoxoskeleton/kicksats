@@ -1,0 +1,7 @@
+# Never commit per-user runtime state (these live in ~/.kicksats on a user's machine,
+# but ignore them here so a stray copy can't leak a Lightning address or client_id).
+config.json
+cli-*.json
+*.local
+node_modules/
+.DS_Store
